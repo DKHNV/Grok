@@ -4,25 +4,25 @@
       "grok-sandbox.com": {
         "after": 18676228727,
         "caught_up": true,
-        "last_poll": "2026-11-28T20:53:21Z"
+        "last_poll": "2026-11-29T08:41:26Z"
       },
       "grok.com": {
         "after": 18497282639,
         "caught_up": true,
-        "last_poll": "2026-11-28T20:53:21Z"
+        "last_poll": "2026-11-29T08:41:26Z"
       },
       "grokusercontent.com": {
         "after": 18043371813,
         "caught_up": true,
-        "last_poll": "2026-11-28T20:53:21Z"
+        "last_poll": "2026-11-29T08:41:26Z"
       },
       "x.ai": {
         "after": 18683937059,
-        "caught_up": false,
-        "last_poll": "2026-11-28T20:53:21Z"
+        "caught_up": true,
+        "last_poll": "2026-11-29T08:41:26Z"
       }
     }
   },
-  "updated_at": "2026-11-28T20:53:21Z",
+  "updated_at": "2026-11-29T08:41:26Z",
   "version": 2
 }
