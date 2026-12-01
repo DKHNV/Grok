@@ -1,8 +1,8 @@
 /ip firewall address-list
 
+add list=grok address=3.101.128.0/24 comment=grok
 add list=grok address=8.228.120.0/24 comment=grok
 add list=grok address=8.234.156.0/24 comment=grok
-add list=grok address=18.144.136.0/24 comment=grok
 add list=grok address=23.227.38.0/24 comment=grok
 add list=grok address=32.201.242.0/24 comment=grok
 add list=grok address=34.16.250.0/24 comment=grok
@@ -26,7 +26,7 @@ add list=grok address=35.227.115.0/24 comment=grok
 add list=grok address=35.227.192.0/24 comment=grok
 add list=grok address=35.245.67.0/24 comment=grok
 add list=grok address=35.245.167.0/24 comment=grok
-add list=grok address=52.8.74.0/24 comment=grok
+add list=grok address=52.8.221.0/24 comment=grok
 add list=grok address=98.88.221.0/24 comment=grok
 add list=grok address=104.18.18.0/23 comment=grok
 add list=grok address=104.18.26.0/23 comment=grok
