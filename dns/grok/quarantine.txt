@@ -1,5 +1,7 @@
 atla-cpu01-intel.hades-api.grok-sandbox.com
 atla-cpu01-staging.hades-api.grok-sandbox.com
+click.c.email.api.x.ai
+click.email.api.x.ai
 cred.grok.com
 hades-atla-cpu01-intel.api.onprem.grok-sandbox.com
 hades-atla-cpu01-staging.api.onprem.grok-sandbox.com
