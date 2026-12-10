@@ -1,6 +1,6 @@
 # Grok DNS Maintenance Report
 
-Generated: `2026-12-09T12:42:22Z`
+Generated: `2026-12-10T04:05:56Z`
 
 ## DNS lifecycle
 
@@ -34,67 +34,68 @@ Average stability: **52.3%**
 | Type | Hosts |
 |---|---:|
 | REFUSED | 4 |
-| TIMEOUT | 44 |
-| TLS_CERT_ERROR | 2 |
+| TIMEOUT | 42 |
+| TLS_CERT_ERROR | 5 |
 
 ### Failure details
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `ebecker.hades-api.grok-sandbox.com` | dead | `2026-11-20T08:29:49Z` | 34 | TIMEOUT | 34.67.206.254 | 0.0 | 23 |
-| `fvugwdk3.email.grok.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 137.22.248.76 | 0.0 | 23 |
-| `gix.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TLS_CERT_ERROR | 34.23.245.206 | 0.0 | 23 |
-| `grok-chat.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 35.245.167.101 | 0.0 | 23 |
-| `grok-code-wild.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 8.234.156.60 | 0.0 | 23 |
-| `grok-code-xai.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 34.48.102.92 | 0.0 | 23 |
-| `grok-computer-wild.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.48.178.33 | 0.0 | 23 |
-| `grok-computer-xai.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.86.77.84 | 0.0 | 23 |
-| `hades-ebecker.api.gcp.grok-sandbox.com` | dead | `2026-11-20T08:29:49Z` | 34 | TIMEOUT | 34.67.206.254 | 0.0 | 23 |
-| `hades-gix.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TLS_CERT_ERROR | 34.23.245.206 | 0.0 | 23 |
-| `hades-grok-chat.api.gcp.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 35.245.167.101 | 0.0 | 23 |
-| `hades-grok-code-wild.api.gcp.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 8.234.156.60 | 0.0 | 23 |
-| `hades-grok-code-xai.api.gcp.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 34.48.102.92 | 0.0 | 23 |
-| `hades-grok-computer-wild.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.48.178.33 | 0.0 | 23 |
-| `hades-grok-computer-xai.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.86.77.84 | 0.0 | 23 |
-| `hades-ic-prod-h100.api.gcp.grok-sandbox.com` | dead | `2026-10-15T04:32:07Z` | 138 | TIMEOUT | 136.70.140.203 | 0.0 | 23 |
-| `hades-iowa.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.67.185.15 | 0.0 | 23 |
-| `hades-janetl.api.gcp.grok-sandbox.com` | dead | `2026-11-09T22:58:08Z` | 56 | TIMEOUT | 136.116.144.143 | 0.0 | 23 |
-| `hades-lv.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | REFUSED | 34.16.250.174 | 0.0 | 23 |
-| `hades-mh.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 35.227.115.226 | 0.0 | 23 |
-| `hades-mini.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 104.196.162.208 | 0.0 | 23 |
-| `hades-nevada.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | REFUSED | 34.125.95.100 | 0.0 | 23 |
-| `hades-odyssey.api.gcp.grok-sandbox.com` | dead | `2026-08-21T18:53:47Z` | 333 | TIMEOUT | 34.86.181.21 | 0.0 | 23 |
-| `hades-ohio.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.162.150.75 | 0.0 | 23 |
-| `hades-rl.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.21.58.27 | 0.0 | 23 |
-| `hades-rl2.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.138.9.57 | 0.0 | 23 |
-| `hades-st.api.gcp.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 34.145.172.50 | 0.0 | 23 |
-| `hades-tool-calling.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 35.245.67.216 | 0.0 | 23 |
-| `hades-vbrowser.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.86.225.51 | 0.0 | 23 |
-| `hades-vendor.api.gcp.grok-sandbox.com` | dead | `2026-11-21T20:03:38Z` | 31 | TIMEOUT | 34.46.244.70 | 0.0 | 23 |
-| `ic-prod-h100.hades-api.grok-sandbox.com` | dead | `2026-10-15T04:32:07Z` | 138 | TIMEOUT | 136.70.140.203 | 0.0 | 23 |
-| `iowa.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.67.185.15 | 0.0 | 23 |
-| `janetl.hades-api.grok-sandbox.com` | dead | `2026-11-09T22:58:08Z` | 56 | TIMEOUT | 136.116.144.143 | 0.0 | 23 |
-| `lv.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | REFUSED | 34.16.250.174 | 0.0 | 23 |
-| `mh.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 35.227.115.226 | 0.0 | 23 |
-| `mini.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 104.196.162.208 | 0.0 | 23 |
-| `nevada.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | REFUSED | 34.125.95.100 | 0.0 | 23 |
-| `nxat9edg.email.grok.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 137.22.224.203 | 0.0 | 23 |
-| `odyssey.hades-api.grok-sandbox.com` | dead | `2026-08-21T18:53:47Z` | 333 | TIMEOUT | 34.86.181.21 | 0.0 | 23 |
-| `ohio.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.162.150.75 | 0.0 | 23 |
-| `rl.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.21.58.27 | 0.0 | 23 |
-| `rl2.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.138.9.57 | 0.0 | 23 |
-| `sip.voice.x.ai` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 8.228.120.166 | 0.0 | 23 |
-| `st.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 34.145.172.50 | 0.0 | 23 |
-| `tool-calling.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 35.245.67.216 | 0.0 | 23 |
-| `us-east-1-raw.api.x.ai` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 184.192.60.67, 3.233.188.96, 98.88.221.157 | 0.0 | 23 |
-| `us-south-1-pltr.api.x.ai` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 199.16.156.221 | 0.0 | 23 |
-| `us-west-1-raw.api.x.ai` | dead | `2026-08-21T10:45:25Z` | 335 | TIMEOUT | 199.16.156.218 | 0.0 | 23 |
-| `vbrowser.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 334 | TIMEOUT | 34.86.225.51 | 0.0 | 23 |
-| `vendor.hades-api.grok-sandbox.com` | dead | `2026-11-21T20:03:38Z` | 31 | TIMEOUT | 34.46.244.70 | 0.0 | 23 |
+| `ebecker.hades-api.grok-sandbox.com` | dead | `2026-11-20T08:29:49Z` | 35 | TIMEOUT | 34.67.206.254 | 0.0 | 23 |
+| `fvugwdk3.email.grok.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 137.22.248.76 | 0.0 | 23 |
+| `gix.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TLS_CERT_ERROR | 34.23.245.206 | 0.0 | 23 |
+| `grok-chat.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 35.245.167.101 | 0.0 | 23 |
+| `grok-code-wild.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 8.234.156.60 | 0.0 | 23 |
+| `grok-code-xai.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 34.48.102.92 | 0.0 | 23 |
+| `grok-computer-wild.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.48.178.33 | 0.0 | 23 |
+| `grok-computer-xai.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.86.77.84 | 0.0 | 23 |
+| `hades-ebecker.api.gcp.grok-sandbox.com` | dead | `2026-11-20T08:29:49Z` | 35 | TIMEOUT | 34.67.206.254 | 0.0 | 23 |
+| `hades-gix.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TLS_CERT_ERROR | 34.23.245.206 | 0.0 | 23 |
+| `hades-grok-chat.api.gcp.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 35.245.167.101 | 0.0 | 23 |
+| `hades-grok-code-wild.api.gcp.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 8.234.156.60 | 0.0 | 23 |
+| `hades-grok-code-xai.api.gcp.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 34.48.102.92 | 0.0 | 23 |
+| `hades-grok-computer-wild.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.48.178.33 | 0.0 | 23 |
+| `hades-grok-computer-xai.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.86.77.84 | 0.0 | 23 |
+| `hades-ic-prod-h100.api.gcp.grok-sandbox.com` | dead | `2026-10-15T04:32:07Z` | 139 | TIMEOUT | 136.70.140.203 | 0.0 | 23 |
+| `hades-iowa.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.67.185.15 | 0.0 | 23 |
+| `hades-janetl.api.gcp.grok-sandbox.com` | dead | `2026-11-09T22:58:08Z` | 57 | TIMEOUT | 136.116.144.143 | 0.0 | 23 |
+| `hades-lv.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | REFUSED | 34.16.250.174 | 0.0 | 23 |
+| `hades-mh.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 35.227.115.226 | 0.0 | 23 |
+| `hades-mini.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 104.196.162.208 | 0.0 | 23 |
+| `hades-nevada.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | REFUSED | 34.125.95.100 | 0.0 | 23 |
+| `hades-odyssey.api.gcp.grok-sandbox.com` | dead | `2026-08-21T18:53:47Z` | 334 | TIMEOUT | 34.86.181.21 | 0.0 | 23 |
+| `hades-ohio.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.162.150.75 | 0.0 | 23 |
+| `hades-rl.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.21.58.27 | 0.0 | 23 |
+| `hades-rl2.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TLS_CERT_ERROR | 34.138.9.57 | 0.0 | 23 |
+| `hades-st.api.gcp.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 34.145.172.50 | 0.0 | 23 |
+| `hades-tool-calling.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 35.245.67.216 | 0.0 | 23 |
+| `hades-vbrowser.api.gcp.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.86.225.51 | 0.0 | 23 |
+| `hades-vendor.api.gcp.grok-sandbox.com` | dead | `2026-11-21T20:03:38Z` | 32 | TIMEOUT | 34.46.244.70 | 0.0 | 23 |
+| `ic-prod-h100.hades-api.grok-sandbox.com` | dead | `2026-10-15T04:32:07Z` | 139 | TIMEOUT | 136.70.140.203 | 0.0 | 23 |
+| `iowa.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.67.185.15 | 0.0 | 23 |
+| `janetl.hades-api.grok-sandbox.com` | dead | `2026-11-09T22:58:08Z` | 57 | TIMEOUT | 136.116.144.143 | 0.0 | 23 |
+| `lv.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | REFUSED | 34.16.250.174 | 0.0 | 23 |
+| `mh.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 35.227.115.226 | 0.0 | 23 |
+| `mini.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 104.196.162.208 | 0.0 | 23 |
+| `nevada.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | REFUSED | 34.125.95.100 | 0.0 | 23 |
+| `nxat9edg.email.grok.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 137.22.224.203 | 0.0 | 23 |
+| `odyssey.hades-api.grok-sandbox.com` | dead | `2026-08-21T18:53:47Z` | 334 | TIMEOUT | 34.86.181.21 | 0.0 | 23 |
+| `ohio.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.162.150.75 | 0.0 | 23 |
+| `rl.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.21.58.27 | 0.0 | 23 |
+| `rl2.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TLS_CERT_ERROR | 34.138.9.57 | 0.0 | 23 |
+| `sip.voice.x.ai` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 8.228.120.166 | 0.0 | 23 |
+| `st.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 34.145.172.50 | 0.0 | 23 |
+| `tool-calling.hades-api.grok-sandbox.com` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 35.245.67.216 | 0.0 | 23 |
+| `us-east-1-raw.api.x.ai` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 184.192.60.67, 3.233.188.96, 98.88.221.157 | 0.0 | 23 |
+| `us-east-4-raw.api.x.ai` | alive | `2026-12-10T04:05:56Z` | 1 | TLS_CERT_ERROR | 34.48.4.24 | 91.3 | 23 |
+| `us-south-1-pltr.api.x.ai` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 199.16.156.221 | 0.0 | 23 |
+| `us-west-1-raw.api.x.ai` | dead | `2026-08-21T10:45:25Z` | 336 | TIMEOUT | 199.16.156.218 | 0.0 | 23 |
+| `vbrowser.hades-api.grok-sandbox.com` | dead | `2026-08-21T13:09:03Z` | 335 | TIMEOUT | 34.86.225.51 | 0.0 | 23 |
+| `vendor.hades-api.grok-sandbox.com` | dead | `2026-11-21T20:03:38Z` | 32 | TIMEOUT | 34.46.244.70 | 0.0 | 23 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-09T12:42:22Z`
+Discovery state updated: `2026-12-10T04:05:56Z`
 
 ## Notes
 
