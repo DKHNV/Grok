@@ -1,6 +1,7 @@
 asia-south1-livekit.grok.com
 asia-south1.livekit.x.ai
 cloud9-cm.api.x.ai
+cred.grok.com
 fou-h100.hades-api.grok-sandbox.com
 grok-api.grok.com
 grok-sandbox.com
