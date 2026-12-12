@@ -3,7 +3,7 @@
 add list=grok address=3.233.188.0/24 comment=grok
 add list=grok address=8.228.120.0/24 comment=grok
 add list=grok address=8.234.156.0/24 comment=grok
-add list=grok address=13.56.108.0/24 comment=grok
+add list=grok address=13.52.113.0/24 comment=grok
 add list=grok address=23.227.38.0/24 comment=grok
 add list=grok address=34.16.250.0/24 comment=grok
 add list=grok address=34.21.58.0/24 comment=grok
@@ -26,7 +26,7 @@ add list=grok address=35.227.115.0/24 comment=grok
 add list=grok address=35.227.192.0/24 comment=grok
 add list=grok address=35.245.67.0/24 comment=grok
 add list=grok address=35.245.167.0/24 comment=grok
-add list=grok address=54.176.185.0/24 comment=grok
+add list=grok address=54.177.193.0/24 comment=grok
 add list=grok address=98.88.221.0/24 comment=grok
 add list=grok address=104.18.18.0/23 comment=grok
 add list=grok address=104.18.26.0/23 comment=grok
