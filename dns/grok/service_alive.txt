@@ -46,7 +46,6 @@ transcription.grok-v2.x.ai
 trust.x.ai
 try.grok.com
 us-east-1.api.x.ai
-us-east-4-raw.api.x.ai
 us-west-1.api.x.ai
 vidgen.x.ai
 webhooks.hooks.x.ai
