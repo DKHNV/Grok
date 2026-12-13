@@ -1,10 +1,8 @@
 atla-cpu01-intel.hades-api.grok-sandbox.com
-atla-cpu01-staging.hades-api.grok-sandbox.com
 click.c.email.api.x.ai
 click.email.api.x.ai
 grokusercontent.com
 hades-atla-cpu01-intel.api.onprem.grok-sandbox.com
-hades-atla-cpu01-staging.api.onprem.grok-sandbox.com
 hades-memy-09-staging.api.onprem.grok-sandbox.com
 hades-memy-20-gb300.api.onprem.grok-sandbox.com
 hades-memy-cpu01-arm.api.onprem.grok-sandbox.com
