@@ -2,27 +2,27 @@
   "sources": {
     "certspotter": {
       "grok-sandbox.com": {
-        "after": 19021039707,
+        "after": 19042906420,
         "caught_up": false,
-        "last_poll": "2026-12-15T14:39:06Z"
+        "last_poll": "2026-12-16T08:55:10Z"
       },
       "grok.com": {
-        "after": 18789457974,
-        "caught_up": true,
-        "last_poll": "2026-12-15T14:39:06Z"
+        "after": 19040093397,
+        "caught_up": false,
+        "last_poll": "2026-12-16T08:55:10Z"
       },
       "grokusercontent.com": {
         "after": 18816338188,
         "caught_up": true,
-        "last_poll": "2026-12-15T14:39:06Z"
+        "last_poll": "2026-12-16T08:55:10Z"
       },
       "x.ai": {
         "after": 18973346667,
         "caught_up": true,
-        "last_poll": "2026-12-15T14:39:06Z"
+        "last_poll": "2026-12-16T08:55:10Z"
       }
     }
   },
-  "updated_at": "2026-12-15T14:39:06Z",
+  "updated_at": "2026-12-16T08:55:10Z",
   "version": 2
 }
