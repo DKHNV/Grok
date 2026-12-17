@@ -22,6 +22,7 @@ deferred-chat.x.ai
 docs.grok.com
 docs.x.ai
 eevidence-uat.x.ai
+eu.api.grok.com
 files-cdn.x.ai
 grok.com
 images-public.x.ai
@@ -34,6 +35,7 @@ livekit.grok.com
 management-api.x.ai
 mcp-sandbox.grokusercontent.com
 merchants.x.ai
+mtls.api.grok.com
 partnerportal.x.ai
 portal.merchants.x.ai
 shop.x.ai
@@ -47,6 +49,7 @@ trust.x.ai
 try.grok.com
 us-east-1.api.x.ai
 us-west-1.api.x.ai
+us.api.grok.com
 vidgen.x.ai
 webhooks.hooks.x.ai
 www.grok.com
