@@ -6,8 +6,10 @@ cred.grok.com
 grok-api.grok.com
 hades-atla-cpu01-staging.api.onprem.grok-sandbox.com
 hades-memy-13-gb300.api.onprem.grok-sandbox.com
+hades-memy-cpu01-x86-staging.api.onprem.grok-sandbox.com
 hades-yihao.api.gcp.grok-sandbox.com
 memy-13-gb300.hades-api.grok-sandbox.com
+memy-cpu01-x86-staging.hades-api.grok-sandbox.com
 status-v2.x.ai
 us-east-4-cm.api.x.ai
 vault-token-check-prod-atla-prod-mc01.x.ai
