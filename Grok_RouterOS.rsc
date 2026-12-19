@@ -28,7 +28,6 @@ add list=grok address=35.245.67.0/24 comment=grok
 add list=grok address=35.245.167.0/24 comment=grok
 add list=grok address=54.67.50.0/24 comment=grok
 add list=grok address=54.177.36.0/24 comment=grok
-add list=grok address=98.88.221.0/24 comment=grok
 add list=grok address=104.18.18.0/23 comment=grok
 add list=grok address=104.18.26.0/23 comment=grok
 add list=grok address=104.18.28.0/23 comment=grok
