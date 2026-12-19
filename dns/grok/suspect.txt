@@ -1,3 +1,5 @@
 fou-h100.hades-api.grok-sandbox.com
 grok-sandbox.com
 hades-fou-h100.api.onprem.grok-sandbox.com
+hades-memy-gb300.api.onprem.grok-sandbox.com
+memy-gb300.hades-api.grok-sandbox.com
