@@ -11,10 +11,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -64,10 +64,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -108,18 +108,18 @@
     },
     "ap-northeast-1-cm.api.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 16,
+      "consecutive_negative_checks": 17,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "ap-northeast-1-cm.api.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 16,
+      "negative_observations": 17,
       "negative_since": "2026-12-11T16:20:28Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -147,18 +147,18 @@
     },
     "api-raw.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 16,
+      "consecutive_negative_checks": 17,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "api-raw.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 16,
+      "negative_observations": 17,
       "negative_since": "2026-12-11T16:20:28Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -195,10 +195,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -248,10 +248,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -301,10 +301,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -354,10 +354,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -407,10 +407,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -460,10 +460,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -513,10 +513,10 @@
         "104.21.37.78",
         "172.67.205.229"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -645,10 +645,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -698,10 +698,10 @@
         "104.21.37.78",
         "172.67.205.229"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -742,18 +742,18 @@
     },
     "atla-cpu01-intel.hades-api.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 59,
+      "consecutive_negative_checks": 60,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-11-16T22:51:50Z",
       "hostname": "atla-cpu01-intel.hades-api.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 59,
+      "negative_observations": 60,
       "negative_since": "2026-11-16T22:51:50Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -770,9 +770,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "atla-cpu01-intel.hades-api.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.96.168.69"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "atla-cpu01-intel.hades-api.grok-sandbox.com",
@@ -846,18 +850,18 @@
     },
     "atla-cpu01.hades-api.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 19,
+      "consecutive_negative_checks": 20,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "atla-cpu01.hades-api.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 19,
+      "negative_observations": 20,
       "negative_since": "2026-12-09T12:42:22Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -874,9 +878,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "atla-cpu01.hades-api.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.96.172.119"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "atla-cpu01.hades-api.grok-sandbox.com",
@@ -904,10 +912,10 @@
       "ipv4": [
         "34.105.181.23"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -923,9 +931,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "bskarabahaty.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.105.181.23"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "bskarabahaty.hades-api.grok-sandbox.com",
@@ -952,10 +962,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1005,10 +1015,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1058,10 +1068,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1102,18 +1112,18 @@
     },
     "click.c.email.api.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 30,
+      "consecutive_negative_checks": 31,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T13:09:03Z",
       "hostname": "click.c.email.api.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 30,
+      "negative_observations": 31,
       "negative_since": "2026-12-02T04:21:46Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -1141,18 +1151,18 @@
     },
     "click.email.api.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 30,
+      "consecutive_negative_checks": 31,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T13:09:03Z",
       "hostname": "click.email.api.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 30,
+      "negative_observations": 31,
       "negative_since": "2026-12-02T04:21:46Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -1189,10 +1199,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1242,10 +1252,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1334,10 +1344,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1387,10 +1397,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1480,10 +1490,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1533,10 +1543,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1587,10 +1597,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1640,10 +1650,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1693,10 +1703,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1746,10 +1756,10 @@
       "ipv4": [
         "34.13.8.230"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -1765,9 +1775,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "dpfeifer.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.13.8.230"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "dpfeifer.hades-api.grok-sandbox.com",
@@ -1793,10 +1805,10 @@
       "ipv4": [
         "34.67.206.254"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1812,9 +1824,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "ebecker.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.67.206.254"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "ebecker.hades-api.grok-sandbox.com",
@@ -1840,10 +1854,10 @@
       "ipv4": [
         "172.65.166.165"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1890,10 +1904,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1943,10 +1957,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -1987,18 +2001,18 @@
     },
     "fou-h100.hades-api.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 13,
+      "consecutive_negative_checks": 14,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-22T18:47:03Z",
       "hostname": "fou-h100.hades-api.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 13,
+      "negative_observations": 14,
       "negative_since": "2026-12-13T22:47:55Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -2015,9 +2029,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "fou-h100.hades-api.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.96.152.51"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "fou-h100.hades-api.grok-sandbox.com",
@@ -2045,10 +2063,10 @@
       "ipv4": [
         "8.234.189.42"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -2064,9 +2082,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "francischong.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "8.234.189.42"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "francischong.hades-api.grok-sandbox.com",
@@ -2092,10 +2112,10 @@
       "ipv4": [
         "137.22.248.76"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -2141,10 +2161,10 @@
       "ipv4": [
         "34.23.245.206"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -2160,9 +2180,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "gix.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.23.245.206"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "gix.hades-api.grok-sandbox.com",
@@ -2227,10 +2249,10 @@
       "ipv4": [
         "35.245.167.101"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -2246,9 +2268,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.202 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "grok-chat.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "35.245.167.101"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "grok-chat.hades-api.grok-sandbox.com",
@@ -2274,10 +2298,10 @@
       "ipv4": [
         "8.234.156.60"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -2293,9 +2317,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "grok-code-wild.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "8.234.156.60"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "grok-code-wild.hades-api.grok-sandbox.com",
@@ -2321,10 +2347,10 @@
       "ipv4": [
         "34.48.102.92"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -2340,9 +2366,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "grok-code-xai.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.48.102.92"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "grok-code-xai.hades-api.grok-sandbox.com",
@@ -2368,10 +2396,10 @@
       "ipv4": [
         "34.48.178.33"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -2387,9 +2415,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "grok-computer-wild.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.48.178.33"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "grok-computer-wild.hades-api.grok-sandbox.com",
@@ -2415,10 +2445,10 @@
       "ipv4": [
         "34.86.77.84"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -2434,9 +2464,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "grok-computer-xai.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.86.77.84"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "grok-computer-xai.hades-api.grok-sandbox.com",
@@ -2454,18 +2486,18 @@
     },
     "grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 13,
+      "consecutive_negative_checks": 14,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T18:53:47Z",
       "hostname": "grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 13,
+      "negative_observations": 14,
       "negative_since": "2026-12-13T22:47:55Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -2477,9 +2509,8 @@
           "status": "NO_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "status": "NO_A"
         },
         "9.9.9.9": {
           "ipv4": [],
@@ -2503,10 +2534,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -2548,18 +2579,18 @@
     },
     "grokusercontent.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 27,
+      "consecutive_negative_checks": 28,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "grokusercontent.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 27,
+      "negative_observations": 28,
       "negative_since": "2026-12-04T21:28:08Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -2587,18 +2618,18 @@
     },
     "hades-atla-cpu01-intel.api.onprem.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 59,
+      "consecutive_negative_checks": 60,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-11-16T22:51:50Z",
       "hostname": "hades-atla-cpu01-intel.api.onprem.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 59,
+      "negative_observations": 60,
       "negative_since": "2026-11-16T22:51:50Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -2615,9 +2646,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.202 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "hades-atla-cpu01-intel.api.onprem.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.96.168.69"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "hades-atla-cpu01-intel.api.onprem.grok-sandbox.com",
@@ -2691,18 +2726,18 @@
     },
     "hades-atla-cpu01.api.onprem.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 19,
+      "consecutive_negative_checks": 20,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T13:09:03Z",
       "hostname": "hades-atla-cpu01.api.onprem.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 19,
+      "negative_observations": 20,
       "negative_since": "2026-12-09T12:42:22Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -2719,9 +2754,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "hades-atla-cpu01.api.onprem.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.96.172.119"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "hades-atla-cpu01.api.onprem.grok-sandbox.com",
@@ -2749,10 +2788,10 @@
       "ipv4": [
         "34.105.181.23"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -2768,9 +2807,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-bskarabahaty.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.105.181.23"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-bskarabahaty.api.gcp.grok-sandbox.com",
@@ -2796,10 +2837,10 @@
       "ipv4": [
         "34.13.8.230"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -2815,9 +2856,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-dpfeifer.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.13.8.230"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-dpfeifer.api.gcp.grok-sandbox.com",
@@ -2843,10 +2886,10 @@
       "ipv4": [
         "34.67.206.254"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -2862,9 +2905,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-ebecker.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.67.206.254"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-ebecker.api.gcp.grok-sandbox.com",
@@ -2882,18 +2927,18 @@
     },
     "hades-fou-h100.api.onprem.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 13,
+      "consecutive_negative_checks": 14,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-22T18:47:03Z",
       "hostname": "hades-fou-h100.api.onprem.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 13,
+      "negative_observations": 14,
       "negative_since": "2026-12-13T22:47:55Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -2910,9 +2955,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "hades-fou-h100.api.onprem.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.96.152.51"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "hades-fou-h100.api.onprem.grok-sandbox.com",
@@ -2940,10 +2989,10 @@
       "ipv4": [
         "8.234.189.42"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -2959,9 +3008,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-francischong.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "8.234.189.42"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-francischong.api.gcp.grok-sandbox.com",
@@ -2987,10 +3038,10 @@
       "ipv4": [
         "34.23.245.206"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3006,9 +3057,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-gix.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.23.245.206"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-gix.api.gcp.grok-sandbox.com",
@@ -3034,10 +3087,10 @@
       "ipv4": [
         "35.245.167.101"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3053,9 +3106,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-grok-chat.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "35.245.167.101"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-grok-chat.api.gcp.grok-sandbox.com",
@@ -3081,10 +3136,10 @@
       "ipv4": [
         "8.234.156.60"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3100,9 +3155,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-grok-code-wild.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "8.234.156.60"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-grok-code-wild.api.gcp.grok-sandbox.com",
@@ -3128,10 +3185,10 @@
       "ipv4": [
         "34.48.102.92"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3147,9 +3204,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-grok-code-xai.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.48.102.92"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-grok-code-xai.api.gcp.grok-sandbox.com",
@@ -3175,10 +3234,10 @@
       "ipv4": [
         "34.48.178.33"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3194,9 +3253,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-grok-computer-wild.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.48.178.33"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-grok-computer-wild.api.gcp.grok-sandbox.com",
@@ -3222,10 +3283,10 @@
       "ipv4": [
         "34.86.77.84"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3241,9 +3302,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-grok-computer-xai.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.86.77.84"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-grok-computer-xai.api.gcp.grok-sandbox.com",
@@ -3269,10 +3332,10 @@
       "ipv4": [
         "136.70.140.203"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3288,9 +3351,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-ic-prod-h100.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "136.70.140.203"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-ic-prod-h100.api.gcp.grok-sandbox.com",
@@ -3316,10 +3381,10 @@
       "ipv4": [
         "35.246.102.53"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -3335,9 +3400,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-ikruk.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "35.246.102.53"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-ikruk.api.gcp.grok-sandbox.com",
@@ -3363,10 +3430,10 @@
       "ipv4": [
         "34.67.185.15"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3382,9 +3449,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-iowa.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.67.185.15"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-iowa.api.gcp.grok-sandbox.com",
@@ -3410,10 +3479,10 @@
       "ipv4": [
         "136.116.144.143"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3429,9 +3498,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-janetl.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "136.116.144.143"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-janetl.api.gcp.grok-sandbox.com",
@@ -3457,10 +3528,10 @@
       "ipv4": [
         "34.16.250.174"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3476,9 +3547,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-lv.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.16.250.174"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-lv.api.gcp.grok-sandbox.com",
@@ -3496,18 +3569,18 @@
     },
     "hades-memy-09-staging.api.onprem.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 26,
+      "consecutive_negative_checks": 27,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "hades-memy-09-staging.api.onprem.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 26,
+      "negative_observations": 27,
       "negative_since": "2026-12-05T08:59:10Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -3524,9 +3597,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "hades-memy-09-staging.api.onprem.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.10.34"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "hades-memy-09-staging.api.onprem.grok-sandbox.com",
@@ -3600,18 +3677,18 @@
     },
     "hades-memy-20-gb300.api.onprem.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 53,
+      "consecutive_negative_checks": 54,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-09-21T04:50:54Z",
       "hostname": "hades-memy-20-gb300.api.onprem.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 53,
+      "negative_observations": 54,
       "negative_since": "2026-11-19T21:27:53Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -3628,9 +3705,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.202 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "hades-memy-20-gb300.api.onprem.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.36.243.103"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "hades-memy-20-gb300.api.onprem.grok-sandbox.com",
@@ -3650,18 +3731,18 @@
     },
     "hades-memy-cpu01-arm.api.onprem.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 26,
+      "consecutive_negative_checks": 27,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "hades-memy-cpu01-arm.api.onprem.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 26,
+      "negative_observations": 27,
       "negative_since": "2026-12-05T08:59:10Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -3678,9 +3759,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "hades-memy-cpu01-arm.api.onprem.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.251.75"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "hades-memy-cpu01-arm.api.onprem.grok-sandbox.com",
@@ -3754,18 +3839,18 @@
     },
     "hades-memy-cpu01-x86.api.onprem.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 25,
+      "consecutive_negative_checks": 26,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "hades-memy-cpu01-x86.api.onprem.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 25,
+      "negative_observations": 26,
       "negative_since": "2026-12-05T21:15:57Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -3782,9 +3867,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "hades-memy-cpu01-x86.api.onprem.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.242.239"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "hades-memy-cpu01-x86.api.onprem.grok-sandbox.com",
@@ -3804,18 +3893,18 @@
     },
     "hades-memy-gb300.api.onprem.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 10,
+      "consecutive_negative_checks": 11,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-16T08:55:10Z",
       "hostname": "hades-memy-gb300.api.onprem.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 10,
+      "negative_observations": 11,
       "negative_since": "2026-12-16T08:55:10Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -3832,9 +3921,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "hades-memy-gb300.api.onprem.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.250.96"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "hades-memy-gb300.api.onprem.grok-sandbox.com",
@@ -3854,18 +3947,18 @@
     },
     "hades-memy.api.onprem.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 20,
+      "consecutive_negative_checks": 21,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T13:09:03Z",
       "hostname": "hades-memy.api.onprem.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 20,
+      "negative_observations": 21,
       "negative_since": "2026-12-08T19:29:10Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -3882,9 +3975,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.202 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "hades-memy.api.onprem.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.4.170"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "hades-memy.api.onprem.grok-sandbox.com",
@@ -3912,10 +4009,10 @@
       "ipv4": [
         "35.227.115.226"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3931,9 +4028,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-mh.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "35.227.115.226"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-mh.api.gcp.grok-sandbox.com",
@@ -3959,10 +4058,10 @@
       "ipv4": [
         "104.196.162.208"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -3978,9 +4077,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-mini.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "104.196.162.208"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-mini.api.gcp.grok-sandbox.com",
@@ -4006,10 +4107,10 @@
       "ipv4": [
         "34.125.95.100"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4025,9 +4126,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-nevada.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.125.95.100"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-nevada.api.gcp.grok-sandbox.com",
@@ -4053,10 +4156,10 @@
       "ipv4": [
         "34.86.181.21"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4072,9 +4175,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-odyssey.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.86.181.21"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-odyssey.api.gcp.grok-sandbox.com",
@@ -4100,10 +4205,10 @@
       "ipv4": [
         "34.162.150.75"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4119,9 +4224,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-ohio.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.162.150.75"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-ohio.api.gcp.grok-sandbox.com",
@@ -4147,10 +4254,10 @@
       "ipv4": [
         "34.105.231.252"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -4166,9 +4273,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-psafronov.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.105.231.252"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-psafronov.api.gcp.grok-sandbox.com",
@@ -4194,10 +4303,10 @@
       "ipv4": [
         "34.21.58.27"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4213,9 +4322,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-rl.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.21.58.27"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-rl.api.gcp.grok-sandbox.com",
@@ -4241,10 +4352,10 @@
       "ipv4": [
         "34.138.9.57"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4260,9 +4371,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-rl2.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.138.9.57"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-rl2.api.gcp.grok-sandbox.com",
@@ -4288,10 +4401,10 @@
       "ipv4": [
         "34.145.172.50"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4307,9 +4420,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-st.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.145.172.50"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-st.api.gcp.grok-sandbox.com",
@@ -4335,10 +4450,10 @@
       "ipv4": [
         "34.150.166.149"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -4354,9 +4469,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-staging.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.150.166.149"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-staging.api.gcp.grok-sandbox.com",
@@ -4382,10 +4499,10 @@
       "ipv4": [
         "35.245.67.216"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4401,9 +4518,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-tool-calling.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "35.245.67.216"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-tool-calling.api.gcp.grok-sandbox.com",
@@ -4429,10 +4548,10 @@
       "ipv4": [
         "34.86.225.51"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4448,9 +4567,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-vbrowser.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.86.225.51"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-vbrowser.api.gcp.grok-sandbox.com",
@@ -4476,10 +4597,10 @@
       "ipv4": [
         "34.46.244.70"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4495,9 +4616,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "hades-vendor.api.gcp.grok-sandbox.com",
+          "ipv4": [
+            "34.46.244.70"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "hades-vendor.api.gcp.grok-sandbox.com",
@@ -4562,10 +4685,10 @@
       "ipv4": [
         "136.70.140.203"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4581,9 +4704,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "ic-prod-h100.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "136.70.140.203"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "ic-prod-h100.hades-api.grok-sandbox.com",
@@ -4609,10 +4734,10 @@
       "ipv4": [
         "35.246.102.53"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -4628,9 +4753,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "ikruk.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "35.246.102.53"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "ikruk.hades-api.grok-sandbox.com",
@@ -4657,10 +4784,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4710,10 +4837,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4762,10 +4889,10 @@
       "ipv4": [
         "34.67.185.15"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4781,9 +4908,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.201 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "iowa.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.67.185.15"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "iowa.hades-api.grok-sandbox.com",
@@ -4809,10 +4938,10 @@
       "ipv4": [
         "136.116.144.143"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4828,9 +4957,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "janetl.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "136.116.144.143"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "janetl.hades-api.grok-sandbox.com",
@@ -4857,10 +4988,10 @@
         "54.67.50.63",
         "54.177.36.239"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4910,10 +5041,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -4963,10 +5094,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5015,10 +5146,10 @@
       "ipv4": [
         "34.110.209.31"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5064,10 +5195,10 @@
       "ipv4": [
         "35.227.192.44"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5114,10 +5245,10 @@
       "ipv4": [
         "34.16.250.174"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5133,9 +5264,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "lv.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.16.250.174"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "lv.hades-api.grok-sandbox.com",
@@ -5162,10 +5295,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5206,18 +5339,18 @@
     },
     "max-raw.api.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 8,
+      "consecutive_negative_checks": 9,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "max-raw.api.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 8,
+      "negative_observations": 9,
       "negative_since": "2026-12-17T07:12:46Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -5254,10 +5387,10 @@
         "104.21.37.78",
         "172.67.205.229"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5298,18 +5431,18 @@
     },
     "memy-09-staging.hades-api.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 26,
+      "consecutive_negative_checks": 27,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "memy-09-staging.hades-api.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 26,
+      "negative_observations": 27,
       "negative_since": "2026-12-05T08:59:10Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -5326,9 +5459,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "memy-09-staging.hades-api.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.10.34"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "memy-09-staging.hades-api.grok-sandbox.com",
@@ -5402,18 +5539,18 @@
     },
     "memy-20-gb300.hades-api.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 53,
+      "consecutive_negative_checks": 54,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-09-21T04:50:54Z",
       "hostname": "memy-20-gb300.hades-api.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 53,
+      "negative_observations": 54,
       "negative_since": "2026-11-19T21:27:53Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -5430,9 +5567,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "memy-20-gb300.hades-api.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.36.243.103"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "memy-20-gb300.hades-api.grok-sandbox.com",
@@ -5452,18 +5593,18 @@
     },
     "memy-cpu01-arm.hades-api.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 26,
+      "consecutive_negative_checks": 27,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "memy-cpu01-arm.hades-api.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 26,
+      "negative_observations": 27,
       "negative_since": "2026-12-05T08:59:10Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -5480,9 +5621,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "memy-cpu01-arm.hades-api.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.251.75"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "memy-cpu01-arm.hades-api.grok-sandbox.com",
@@ -5556,18 +5701,18 @@
     },
     "memy-cpu01-x86.hades-api.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 25,
+      "consecutive_negative_checks": 26,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "memy-cpu01-x86.hades-api.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 25,
+      "negative_observations": 26,
       "negative_since": "2026-12-05T21:15:57Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -5584,9 +5729,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "memy-cpu01-x86.hades-api.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.242.239"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "memy-cpu01-x86.hades-api.grok-sandbox.com",
@@ -5606,18 +5755,18 @@
     },
     "memy-gb300.hades-api.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 10,
+      "consecutive_negative_checks": 11,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-16T08:55:10Z",
       "hostname": "memy-gb300.hades-api.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 10,
+      "negative_observations": 11,
       "negative_since": "2026-12-16T08:55:10Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -5634,9 +5783,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "memy-gb300.hades-api.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.250.96"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "memy-gb300.hades-api.grok-sandbox.com",
@@ -5656,18 +5809,18 @@
     },
     "memy.hades-api.grok-sandbox.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 20,
+      "consecutive_negative_checks": 21,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T13:09:03Z",
       "hostname": "memy.hades-api.grok-sandbox.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 20,
+      "negative_observations": 21,
       "negative_since": "2026-12-08T19:29:10Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -5684,9 +5837,13 @@
           "status": "NON_GLOBAL_A"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
+          "canonical_name": "memy.hades-api.grok-sandbox.com",
+          "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
-          "status": "TIMEOUT"
+          "non_global_ipv4": [
+            "10.37.4.170"
+          ],
+          "status": "NON_GLOBAL_A"
         },
         "9.9.9.9": {
           "canonical_name": "memy.hades-api.grok-sandbox.com",
@@ -5715,10 +5872,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5767,10 +5924,10 @@
       "ipv4": [
         "35.227.115.226"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5786,9 +5943,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "mh.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "35.227.115.226"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "mh.hades-api.grok-sandbox.com",
@@ -5814,10 +5973,10 @@
       "ipv4": [
         "104.196.162.208"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5833,9 +5992,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "mini.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "104.196.162.208"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "mini.hades-api.grok-sandbox.com",
@@ -5862,10 +6023,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5914,10 +6075,10 @@
       "ipv4": [
         "34.125.95.100"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -5933,9 +6094,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "nevada.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.125.95.100"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "nevada.hades-api.grok-sandbox.com",
@@ -5961,10 +6124,10 @@
       "ipv4": [
         "137.22.224.203"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6010,10 +6173,10 @@
       "ipv4": [
         "34.86.181.21"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6029,9 +6192,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "odyssey.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.86.181.21"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "odyssey.hades-api.grok-sandbox.com",
@@ -6057,10 +6222,10 @@
       "ipv4": [
         "34.162.150.75"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6076,9 +6241,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "ohio.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.162.150.75"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "ohio.hades-api.grok-sandbox.com",
@@ -6105,10 +6272,10 @@
         "104.20.25.123",
         "172.66.167.209"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6158,10 +6325,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6210,10 +6377,10 @@
       "ipv4": [
         "34.105.231.252"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -6229,9 +6396,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "psafronov.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.105.231.252"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "psafronov.hades-api.grok-sandbox.com",
@@ -6249,18 +6418,18 @@
     },
     "research-models-cm.api.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 16,
+      "consecutive_negative_checks": 17,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "research-models-cm.api.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 16,
+      "negative_observations": 17,
       "negative_since": "2026-12-11T16:20:28Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -6288,18 +6457,18 @@
     },
     "research-vendors-cm.api.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 16,
+      "consecutive_negative_checks": 17,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "research-vendors-cm.api.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 16,
+      "negative_observations": 17,
       "negative_since": "2026-12-11T16:20:28Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -6335,10 +6504,10 @@
       "ipv4": [
         "34.21.58.27"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6354,9 +6523,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "rl.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.21.58.27"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "rl.hades-api.grok-sandbox.com",
@@ -6382,10 +6553,10 @@
       "ipv4": [
         "34.138.9.57"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6401,9 +6572,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "rl2.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.138.9.57"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "rl2.hades-api.grok-sandbox.com",
@@ -6429,10 +6602,10 @@
       "ipv4": [
         "23.227.38.74"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6478,10 +6651,10 @@
       "ipv4": [
         "34.11.90.42"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -6527,10 +6700,10 @@
       "ipv4": [
         "8.228.120.166"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6577,10 +6750,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6630,10 +6803,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6683,10 +6856,10 @@
         "104.18.35.233",
         "172.64.152.23"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6736,10 +6909,10 @@
         "104.18.35.233",
         "172.64.152.23"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6788,10 +6961,10 @@
       "ipv4": [
         "34.145.172.50"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -6807,9 +6980,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "st.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.145.172.50"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "st.hades-api.grok-sandbox.com",
@@ -6827,18 +7002,18 @@
     },
     "staging-cm-api.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 35,
+      "consecutive_negative_checks": 36,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "staging-cm-api.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 35,
+      "negative_observations": 36,
       "negative_since": "2026-11-28T20:53:21Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -6874,10 +7049,10 @@
       "ipv4": [
         "34.150.166.149"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": "2026-08-23T15:17:42Z",
@@ -6893,9 +7068,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "staging.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.150.166.149"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "staging.hades-api.grok-sandbox.com",
@@ -6961,10 +7138,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7013,10 +7190,10 @@
       "ipv4": [
         "35.245.67.216"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7032,9 +7209,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.204 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "tool-calling.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "35.245.67.216"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "tool-calling.hades-api.grok-sandbox.com",
@@ -7061,10 +7240,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7114,10 +7293,10 @@
         "104.18.26.175",
         "104.18.27.175"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7167,10 +7346,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7250,18 +7429,18 @@
     },
     "typeahead.grok.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 67,
+      "consecutive_negative_checks": 68,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "typeahead.grok.com",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 67,
+      "negative_observations": 68,
       "negative_since": "2026-11-13T07:53:18Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -7299,10 +7478,10 @@
         "3.233.188.96",
         "184.192.60.67"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7355,10 +7534,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7438,18 +7617,18 @@
     },
     "us-east-4-comfyui-raw.api.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 21,
+      "consecutive_negative_checks": 22,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "us-east-4-comfyui-raw.api.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 21,
+      "negative_observations": 22,
       "negative_since": "2026-12-08T02:57:05Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -7485,10 +7664,10 @@
       "ipv4": [
         "34.48.4.24"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7526,18 +7705,18 @@
     },
     "us-saltlake-2-raw.api.x.ai": {
       "canonical_name": null,
-      "consecutive_negative_checks": 8,
+      "consecutive_negative_checks": 9,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "hostname": "us-saltlake-2-raw.api.x.ai",
       "ipv4": [],
-      "last_check": "2026-12-19T13:11:46Z",
-      "last_failure": "2026-12-19T13:11:46Z",
-      "last_negative": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
+      "last_failure": "2026-12-19T22:03:49Z",
+      "last_negative": "2026-12-19T22:03:49Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 8,
+      "negative_observations": 9,
       "negative_since": "2026-12-17T07:12:46Z",
       "policy_excluded_at": null,
       "policy_reason": null,
@@ -7573,10 +7752,10 @@
       "ipv4": [
         "199.16.156.221"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7622,10 +7801,10 @@
       "ipv4": [
         "199.16.156.218"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7672,10 +7851,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7725,10 +7904,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7816,10 +7995,10 @@
       "ipv4": [
         "34.86.225.51"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7835,9 +8014,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.203 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "vbrowser.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.86.225.51"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "vbrowser.hades-api.grok-sandbox.com",
@@ -7863,10 +8044,10 @@
       "ipv4": [
         "34.46.244.70"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7882,9 +8063,11 @@
           "status": "OK"
         },
         "8.8.8.8": {
-          "detail": "The resolution lifetime expired after 4.202 seconds: Server Do53:8.8.8.8@53 answered The DNS operation timed out.; Server Do53:8.8.8.8@53 answered The DNS operation timed out.",
-          "ipv4": [],
-          "status": "TIMEOUT"
+          "canonical_name": "vendor.hades-api.grok-sandbox.com",
+          "ipv4": [
+            "34.46.244.70"
+          ],
+          "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "vendor.hades-api.grok-sandbox.com",
@@ -7911,10 +8094,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -7964,10 +8147,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -8017,10 +8200,10 @@
         "104.18.28.234",
         "104.18.29.234"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -8070,10 +8253,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -8123,10 +8306,10 @@
         "104.18.18.80",
         "104.18.19.80"
       ],
-      "last_check": "2026-12-19T13:11:46Z",
+      "last_check": "2026-12-19T22:03:49Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-19T13:11:46Z",
+      "last_success": "2026-12-19T22:03:49Z",
       "negative_observations": 0,
       "negative_since": null,
       "policy_excluded_at": null,
@@ -8206,6 +8389,6 @@
       "status": "expired"
     }
   },
-  "updated_at": "2026-12-19T13:11:46Z",
+  "updated_at": "2026-12-19T22:03:49Z",
   "version": 2
 }
