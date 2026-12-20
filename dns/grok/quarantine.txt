@@ -20,5 +20,4 @@ memy.hades-api.grok-sandbox.com
 research-models-cm.api.x.ai
 research-vendors-cm.api.x.ai
 staging-cm-api.x.ai
-typeahead.grok.com
 us-east-4-comfyui-raw.api.x.ai
