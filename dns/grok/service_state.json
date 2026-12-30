@@ -18,14 +18,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 307,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 307,
           "ip": "104.18.18.80",
@@ -296,20 +288,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 307,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "accounts.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -331,14 +331,6 @@
       "first_seen": "2026-11-20T08:29:49Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 405,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 405,
           "ip": "104.18.28.234",
@@ -609,20 +601,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 405,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "analytics.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -644,14 +644,6 @@
       "first_seen": "2026-12-04T08:17:18Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 403,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 403,
           "ip": "104.18.18.80",
@@ -922,20 +914,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 421,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "api.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -957,14 +957,6 @@
       "first_seen": "2026-10-23T21:21:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -1235,20 +1227,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "api.merchants.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1270,14 +1270,6 @@
       "first_seen": "2026-10-23T21:21:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -1548,20 +1540,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "api.staging.merchants.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1583,14 +1583,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 421,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 421,
           "ip": "104.18.18.80",
@@ -1861,20 +1853,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 421,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "api.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1896,14 +1896,6 @@
       "first_seen": "2026-12-02T04:21:46Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "104.18.28.234",
@@ -2174,20 +2166,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "app-builder-deployer.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2209,14 +2209,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -2487,20 +2479,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "app-media.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2522,14 +2522,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "104.21.37.78",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "104.21.37.78",
@@ -2800,20 +2792,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "104.21.37.78",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "artifacts.grokusercontent.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.21.37.78",
         "172.67.205.229"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3175,14 +3175,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.28.234",
@@ -3453,20 +3445,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "assets.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3488,14 +3488,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.21.37.78",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.21.37.78",
@@ -3766,20 +3758,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.21.37.78",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "assets.grokusercontent.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.21.37.78",
         "172.67.205.229"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3917,14 +3917,6 @@
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -4195,20 +4187,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "c.email.api.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4230,14 +4230,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.28.234",
@@ -4508,20 +4500,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "cdn.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4543,14 +4543,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.28.234",
@@ -4821,20 +4813,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "cli-chat-proxy.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4856,14 +4856,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.28.234",
@@ -5134,20 +5126,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "click.email.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5169,14 +5169,6 @@
       "first_seen": "2026-12-05T08:59:10Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -5447,20 +5439,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "click.send.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5482,14 +5482,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.28.234",
@@ -5760,20 +5752,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "code.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5795,14 +5795,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 307,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 307,
           "ip": "104.18.18.80",
@@ -6073,20 +6065,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 307,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "console.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6217,14 +6217,6 @@
       "first_seen": "2026-12-03T08:58:11Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 307,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 307,
           "ip": "104.18.18.80",
@@ -6495,20 +6487,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 302,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "data-procurement.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6530,14 +6530,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -6808,20 +6800,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "data.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6843,14 +6843,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -7121,20 +7113,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "deferred-chat.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7156,14 +7156,6 @@
       "first_seen": "2026-11-18T08:30:08Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 308,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 308,
           "ip": "104.18.28.234",
@@ -7434,20 +7426,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 308,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "docs.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7469,14 +7469,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 301,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 301,
           "ip": "104.18.18.80",
@@ -7747,20 +7739,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 301,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "docs.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7889,20 +7889,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 77,
+      "consecutive_failures": 78,
       "ever_alive": false,
-      "failure_observations": 77,
+      "failure_observations": 78,
       "failure_since": "2026-11-20T08:29:49Z",
       "first_seen": "2026-11-20T08:29:49Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -8174,15 +8166,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "ebecker.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -8222,13 +8222,6 @@
       "first_seen": "2026-09-23T04:41:09Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "ip": "172.65.166.165",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "TLS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "ip": "172.65.166.165",
           "result": "ALIVE",
@@ -8465,13 +8458,20 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "TLS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "ip": "172.65.166.165",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "TLS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "eevidence-uat.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
         "at": "2026-11-14T18:43:24Z",
         "attempts": [
@@ -8491,7 +8491,7 @@
         "172.65.166.165"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8775,20 +8775,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 421,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 33,
-      "history_successes": 33,
+      "history_samples": 34,
+      "history_successes": 34,
       "hostname": "eu.api.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8809,14 +8817,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
@@ -9088,20 +9088,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "files-cdn.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -9238,20 +9246,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -9523,15 +9523,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "fvugwdk3.email.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -9562,20 +9570,12 @@
           "status": "TLS_CERT_ERROR"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TLS_CERT_ERROR"
-          ],
-          "type": "TLS_CERT_ERROR"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -9847,15 +9847,23 @@
             "TLS_CERT_ERROR"
           ],
           "type": "TLS_CERT_ERROR"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TLS_CERT_ERROR"
+          ],
+          "type": "TLS_CERT_ERROR"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "gix.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)",
@@ -9886,20 +9894,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -10171,15 +10171,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "grok-chat.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -10210,20 +10218,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -10495,15 +10495,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "grok-code-wild.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -10534,20 +10542,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -10819,15 +10819,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "grok-code-xai.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -10858,20 +10866,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -11143,15 +11143,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "grok-computer-wild.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -11182,20 +11190,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -11467,15 +11467,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "grok-computer-xai.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -11515,14 +11523,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "104.18.28.234",
@@ -11793,20 +11793,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -12051,20 +12059,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 77,
+      "consecutive_failures": 78,
       "ever_alive": false,
-      "failure_observations": 77,
+      "failure_observations": 78,
       "failure_since": "2026-11-20T08:29:49Z",
       "first_seen": "2026-11-20T08:29:49Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -12336,15 +12336,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-ebecker.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -12491,20 +12499,12 @@
           "status": "TLS_CERT_ERROR"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TLS_CERT_ERROR"
-          ],
-          "type": "TLS_CERT_ERROR"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -12776,15 +12776,23 @@
             "TLS_CERT_ERROR"
           ],
           "type": "TLS_CERT_ERROR"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TLS_CERT_ERROR"
+          ],
+          "type": "TLS_CERT_ERROR"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-gix.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)",
@@ -12815,20 +12823,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -13100,15 +13100,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-grok-chat.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -13139,20 +13147,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -13424,15 +13424,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-grok-code-wild.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -13463,20 +13471,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -13748,15 +13748,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-grok-code-xai.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -13787,20 +13795,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -14072,15 +14072,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-grok-computer-wild.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -14111,20 +14119,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -14396,15 +14396,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-grok-computer-xai.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -14435,20 +14443,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 181,
+      "consecutive_failures": 182,
       "ever_alive": false,
-      "failure_observations": 181,
+      "failure_observations": 182,
       "failure_since": "2026-10-15T04:32:07Z",
       "first_seen": "2026-10-15T04:32:07Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -14720,15 +14720,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-ic-prod-h100.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -14883,20 +14891,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -15168,15 +15168,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-iowa.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -15207,20 +15215,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 99,
+      "consecutive_failures": 100,
       "ever_alive": false,
-      "failure_observations": 99,
+      "failure_observations": 100,
       "failure_since": "2026-11-09T22:58:08Z",
       "first_seen": "2026-11-09T22:58:08Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -15492,15 +15492,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-janetl.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -15531,20 +15539,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "REFUSED"
-          ],
-          "type": "REFUSED"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -15816,15 +15816,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-lv.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -15855,20 +15863,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -16140,15 +16140,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-mh.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -16179,20 +16187,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -16464,15 +16464,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-mini.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -16503,20 +16511,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -16788,15 +16788,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-nevada.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -16827,20 +16835,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 376,
+      "consecutive_failures": 377,
       "ever_alive": false,
-      "failure_observations": 376,
+      "failure_observations": 377,
       "failure_since": "2026-08-21T18:53:47Z",
       "first_seen": "2026-08-21T18:53:47Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -17112,15 +17112,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-odyssey.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -17151,20 +17159,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -17436,15 +17436,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-ohio.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -17591,20 +17599,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -17876,15 +17876,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-rl.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -17915,20 +17923,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -18200,15 +18200,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-rl2.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -18239,20 +18247,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -18524,15 +18524,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-st.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -18687,20 +18695,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -18972,15 +18972,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-tool-calling.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -19011,20 +19019,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -19296,15 +19296,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-vbrowser.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -19335,20 +19343,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 74,
+      "consecutive_failures": 75,
       "ever_alive": false,
-      "failure_observations": 74,
+      "failure_observations": 75,
       "failure_since": "2026-11-21T20:03:38Z",
       "first_seen": "2026-11-21T20:03:38Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -19620,15 +19620,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "hades-vendor.api.gcp.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -19659,20 +19667,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 181,
+      "consecutive_failures": 182,
       "ever_alive": false,
-      "failure_observations": 181,
+      "failure_observations": 182,
       "failure_since": "2026-10-15T04:32:07Z",
       "first_seen": "2026-10-15T04:32:07Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -19944,15 +19944,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "ic-prod-h100.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -20116,14 +20124,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -20394,20 +20394,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "images-public.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -20429,14 +20437,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -20707,20 +20707,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "imgen.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -20733,20 +20741,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -21018,15 +21018,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "iowa.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -21057,20 +21065,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 99,
+      "consecutive_failures": 100,
       "ever_alive": false,
-      "failure_observations": 99,
+      "failure_observations": 100,
       "failure_since": "2026-11-09T22:58:08Z",
       "first_seen": "2026-11-09T22:58:08Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -21342,15 +21342,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "janetl.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -21390,14 +21398,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "54.177.36.239",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "54.177.36.239",
@@ -21668,20 +21668,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "52.8.60.90",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "jf.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "52.8.60.90",
         "54.215.80.52"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -21703,14 +21711,6 @@
       "first_seen": "2026-11-06T19:56:21Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "104.18.28.234",
@@ -21981,20 +21981,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "learn.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -22016,14 +22024,6 @@
       "first_seen": "2026-10-07T05:53:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -22294,20 +22294,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "links.email.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -22329,14 +22337,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "34.110.209.31",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "34.110.209.31",
@@ -22607,19 +22607,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "34.110.209.31",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "livekit-enterprise.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "34.110.209.31"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -22641,14 +22649,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "35.227.192.44",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "35.227.192.44",
@@ -22919,19 +22919,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "35.227.192.44",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "livekit.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "35.227.192.44"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -22944,20 +22952,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "REFUSED"
-          ],
-          "type": "REFUSED"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -23229,15 +23229,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "lv.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -23277,14 +23285,6 @@
       "first_seen": "2026-12-03T08:58:11Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -23555,20 +23555,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "management-api.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -23590,14 +23598,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "104.21.37.78",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "104.21.37.78",
@@ -23868,20 +23868,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "104.21.37.78",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "mcp-sandbox.grokusercontent.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.21.37.78",
         "172.67.205.229"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -23903,14 +23911,6 @@
       "first_seen": "2026-11-26T22:17:26Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "104.18.18.80",
@@ -24181,20 +24181,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "merchants.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -24207,20 +24215,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -24492,15 +24492,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "mh.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -24531,20 +24539,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -24816,15 +24816,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "mini.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -25126,20 +25134,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 403,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 33,
-      "history_successes": 33,
+      "history_samples": 34,
+      "history_successes": 34,
       "hostname": "mtls.api.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -25152,20 +25168,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -25437,15 +25445,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "nevada.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -25476,20 +25492,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -25761,15 +25769,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "nxat9edg.email.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -25800,20 +25816,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 376,
+      "consecutive_failures": 377,
       "ever_alive": false,
-      "failure_observations": 376,
+      "failure_observations": 377,
       "failure_since": "2026-08-21T18:53:47Z",
       "first_seen": "2026-08-21T18:53:47Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -26085,15 +26093,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "odyssey.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -26124,20 +26140,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -26409,15 +26417,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "ohio.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -26457,14 +26473,6 @@
       "first_seen": "2026-10-13T14:06:06Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 302,
-          "ip": "104.20.25.123",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 302,
           "ip": "104.20.25.123",
@@ -26735,20 +26743,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 302,
+          "ip": "104.20.25.123",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "partnerportal.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.20.25.123",
         "172.66.167.209"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -26770,14 +26786,6 @@
       "first_seen": "2026-10-27T18:41:59Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 308,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 308,
           "ip": "104.18.18.80",
@@ -27048,20 +27056,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 308,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "portal.merchants.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -27190,20 +27206,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -27475,15 +27483,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "rl.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -27514,20 +27530,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -27799,15 +27807,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "rl2.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -27973,20 +27989,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 16,
-      "history_successes": 16,
+      "history_samples": 17,
+      "history_successes": 17,
       "hostname": "secret-scanning.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -28007,14 +28031,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 301,
-          "ip": "23.227.38.74",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 301,
@@ -28286,19 +28302,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 301,
+          "ip": "23.227.38.74",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "shop.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "23.227.38.74"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -28435,20 +28459,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -28720,15 +28736,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "sip.voice.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -28768,14 +28792,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 405,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 405,
           "ip": "104.18.18.80",
@@ -29046,20 +29062,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 405,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "slack.hooks.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -29081,14 +29105,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 403,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 403,
           "ip": "104.18.28.234",
@@ -29359,20 +29375,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 403,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "ssff.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -29394,14 +29418,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "104.18.35.233",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "104.18.35.233",
@@ -29672,20 +29688,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "104.18.35.233",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "sso-auth.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.35.233",
         "172.64.152.23"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -29707,14 +29731,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.35.233",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.35.233",
@@ -29985,20 +30001,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.35.233",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "sso.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.35.233",
         "172.64.152.23"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -30011,20 +30035,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -30296,15 +30312,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "st.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -30808,14 +30832,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "104.18.18.80",
@@ -31086,20 +31102,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "status.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -31112,20 +31136,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -31397,15 +31413,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "tool-calling.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -31445,14 +31469,6 @@
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 426,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 426,
           "ip": "104.18.18.80",
@@ -31723,20 +31739,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 426,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "transcription.grok-v2.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -31758,14 +31782,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 200,
-          "ip": "104.18.26.175",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 200,
           "ip": "104.18.26.175",
@@ -32036,20 +32052,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 200,
+          "ip": "104.18.26.175",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "trust.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.26.175",
         "104.18.27.175"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -32071,14 +32095,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 302,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 302,
           "ip": "104.18.28.234",
@@ -32349,20 +32365,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 302,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "try.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -32387,20 +32411,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -32672,15 +32688,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "us-east-1-raw.api.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -32734,14 +32758,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 421,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 421,
           "ip": "104.18.18.80",
@@ -33012,20 +33028,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 421,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "us-east-1.api.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -33038,20 +33062,12 @@
           "status": "TLS_CERT_ERROR"
         }
       ],
-      "consecutive_failures": 43,
+      "consecutive_failures": 44,
       "ever_alive": true,
-      "failure_observations": 43,
+      "failure_observations": 44,
       "failure_since": "2026-12-10T04:05:56Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TLS_CERT_ERROR"
-          ],
-          "type": "TLS_CERT_ERROR"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -33323,15 +33339,23 @@
             "TLS_CERT_ERROR"
           ],
           "type": "TLS_CERT_ERROR"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TLS_CERT_ERROR"
+          ],
+          "type": "TLS_CERT_ERROR"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "us-east-4-raw.api.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1035)",
@@ -33362,20 +33386,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -33647,15 +33663,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "us-south-1-pltr.api.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -33686,20 +33710,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "ever_alive": false,
-      "failure_observations": 378,
+      "failure_observations": 379,
       "failure_since": "2026-08-21T10:45:25Z",
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -33971,15 +33987,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "us-west-1-raw.api.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -34019,14 +34043,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 503,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 503,
           "ip": "104.18.18.80",
@@ -34297,20 +34313,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 503,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "us-west-1.api.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -34594,20 +34618,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 421,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 33,
-      "history_successes": 33,
+      "history_samples": 34,
+      "history_successes": 34,
       "hostname": "us.api.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -34620,20 +34652,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 377,
+      "consecutive_failures": 378,
       "ever_alive": false,
-      "failure_observations": 377,
+      "failure_observations": 378,
       "failure_since": "2026-08-21T13:09:03Z",
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -34905,15 +34929,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "vbrowser.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -34944,20 +34976,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 74,
+      "consecutive_failures": 75,
       "ever_alive": false,
-      "failure_observations": 74,
+      "failure_observations": 75,
       "failure_since": "2026-11-21T20:03:38Z",
       "first_seen": "2026-11-21T20:03:38Z",
       "history": [
-        {
-          "at": "2026-12-16T08:55:10Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-12-16T21:41:32Z",
           "result": "FAILURE",
@@ -35229,15 +35253,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
       "history_failures": 35,
       "history_samples": 35,
       "history_successes": 0,
       "hostname": "vendor.hades-api.grok-sandbox.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": {
-        "at": "2026-12-30T07:51:59Z",
+        "at": "2026-12-30T20:12:15Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -35277,14 +35309,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 404,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 404,
           "ip": "104.18.18.80",
@@ -35555,20 +35579,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 404,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "vidgen.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -35590,14 +35622,6 @@
       "first_seen": "2026-08-21T13:09:03Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 405,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 405,
           "ip": "104.18.18.80",
@@ -35868,20 +35892,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 405,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "webhooks.hooks.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -35903,14 +35935,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 301,
-          "ip": "104.18.28.234",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 301,
           "ip": "104.18.28.234",
@@ -36181,20 +36205,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 301,
+          "ip": "104.18.28.234",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "www.grok.com",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.28.234",
         "104.18.29.234"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -36216,14 +36248,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 301,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 301,
           "ip": "104.18.18.80",
@@ -36494,20 +36518,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 301,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "www.x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -36529,14 +36561,6 @@
       "first_seen": "2026-08-21T10:45:25Z",
       "history": [
         {
-          "at": "2026-12-16T08:55:10Z",
-          "http_status": 308,
-          "ip": "104.18.18.80",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
           "at": "2026-12-16T21:41:32Z",
           "http_status": 308,
           "ip": "104.18.18.80",
@@ -36807,24 +36831,32 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-30T20:12:15Z",
+          "http_status": 308,
+          "ip": "104.18.18.80",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
       "history_samples": 35,
       "history_successes": 35,
       "hostname": "x.ai",
-      "last_check": "2026-12-30T07:51:59Z",
+      "last_check": "2026-12-30T20:12:15Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.18.80",
         "104.18.19.80"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-30T07:51:59Z",
+      "last_success": "2026-12-30T20:12:15Z",
       "stability_score": 100.0,
       "status": "alive"
     }
   },
-  "updated_at": "2026-12-30T07:51:59Z",
+  "updated_at": "2026-12-30T20:12:15Z",
   "version": 3
 }
