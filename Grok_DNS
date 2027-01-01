@@ -43,6 +43,7 @@ hades-grok-computer-xai.api.gcp.grok-sandbox.com
 hades-ic-prod-h100.api.gcp.grok-sandbox.com
 hades-iowa.api.gcp.grok-sandbox.com
 hades-janetl.api.gcp.grok-sandbox.com
+hades-kiy-h100.api.aws.grok-sandbox.com
 hades-lv.api.gcp.grok-sandbox.com
 hades-mh.api.gcp.grok-sandbox.com
 hades-mini.api.gcp.grok-sandbox.com
@@ -61,6 +62,7 @@ imgen.x.ai
 iowa.hades-api.grok-sandbox.com
 janetl.hades-api.grok-sandbox.com
 jf.x.ai
+kiy-h100.hades-api.grok-sandbox.com
 learn.grok.com
 links.email.x.ai
 livekit-enterprise.grok.com
