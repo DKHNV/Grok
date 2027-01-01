@@ -3,26 +3,26 @@
     "certspotter": {
       "grok-sandbox.com": {
         "after": 19381081448,
-        "caught_up": false,
-        "last_poll": "2027-01-01T08:09:36Z"
+        "caught_up": true,
+        "last_poll": "2027-01-01T20:50:21Z"
       },
       "grok.com": {
         "after": 19370698773,
         "caught_up": true,
-        "last_poll": "2027-01-01T08:09:36Z"
+        "last_poll": "2027-01-01T20:50:21Z"
       },
       "grokusercontent.com": {
         "after": 19267685892,
         "caught_up": true,
-        "last_poll": "2027-01-01T08:09:36Z"
+        "last_poll": "2027-01-01T20:50:21Z"
       },
       "x.ai": {
-        "after": 19348499372,
-        "caught_up": true,
-        "last_poll": "2027-01-01T08:09:36Z"
+        "after": 19402200444,
+        "caught_up": false,
+        "last_poll": "2027-01-01T20:50:21Z"
       }
     }
   },
-  "updated_at": "2027-01-01T08:09:36Z",
+  "updated_at": "2027-01-01T20:50:21Z",
   "version": 2
 }
